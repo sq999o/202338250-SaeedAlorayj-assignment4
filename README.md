@@ -34,4 +34,14 @@ On Windows, use `py -m http.server 8000` if your Python launcher is named `py`. 
 | [AI usage report](docs/ai-usage-report.md) | Assistance, evidence log and declaration for student review |
 | [Slides](presentation/slides.pdf) · [Demo video](presentation/demo-video.mp4) · [Speaking notes](presentation/speaker-notes.md) | English presentation and demonstration |
 
+## Learning outcomes
+
+I learned how HTML, CSS, and JavaScript work together to create an interactive website. I also improved my understanding of API integration, input validation, and website testing. This assignment helped me connect my previous processor project with web development and understand how ALU operations can be demonstrated through a web interface.
+
+## Responsible use and student modifications
+
 ChatGPT (Codex) assisted with programming, testing, documentation, slides, script and video production. The demo uses synthetic English narration. AI evidence is submitted separately on Blackboard.
+
+I personally updated the processor project description in `index.html` to reflect my experience working on the 16-bit processor with my teammate. I used ChatGPT to suggest the wording of the updated description and assist with writing the learning outcomes and this disclosure.
+
+I verified my changes by opening the website in my browser, checking the updated description, and testing the ALU workbench to make sure it still worked correctly.
