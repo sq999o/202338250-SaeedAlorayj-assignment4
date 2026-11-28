@@ -40,7 +40,7 @@ I learned how HTML, CSS, and JavaScript work together to create an interactive w
 
 ## Responsible use and student modifications
 
-ChatGPT (Codex) assisted with programming, testing, documentation, slides, script and video production. The demo uses synthetic English narration. AI evidence is submitted separately on Blackboard.
+ChatGPT (Codex) assisted with programming, testing, documentation, slides, script. The presentation was recorded by me using my own voice. AI evidence is submitted separately on Blackboard.
 
 I personally updated the processor project description in `index.html` to reflect my experience working on the 16-bit processor with my teammate. I used ChatGPT to suggest the wording of the updated description and assist with writing the learning outcomes and this disclosure.
 
