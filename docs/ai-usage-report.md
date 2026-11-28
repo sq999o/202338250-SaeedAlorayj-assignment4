@@ -34,7 +34,7 @@ My personal modification focuses on updating the processor project description i
 
 I also revised the README.md and AI usage report to include learning outcomes and a clearer explanation of AI assistance. ChatGPT helped me prepare the wording for these additional modifications.
 
-To verify the modifications, I need to open the website in my browser, check the updated description, and test the ALU workbench to ensure that its functionality remains unchanged.
+I verified my modifications by opening the website in my browser, checking the updated description, and testing the ALU workbench to ensure that its functionality remained unchanged.
 
 The complete and unedited conversations, including the additional AI interactions, must be included in the separate evidence ZIP submitted on Blackboard.
 
