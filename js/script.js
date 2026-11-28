@@ -1,5 +1,5 @@
-// Portfolio Assignment 3
-// Handles theme preferences, live project search, and contact form validation.
+// Portfolio Assignment 4
+// Handles theme preferences, live project search, contact form validation, and visit timer.
 
 const themeToggle = document.getElementById("theme-toggle");
 const themeMessage = document.getElementById("theme-message");
