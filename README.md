@@ -1,27 +1,37 @@
-# Saeed Alorayj | Portfolio
+# Saeed Alorayj · Personal Web Application
 
-A personal portfolio for SWE 363 Assignment 3 at KFUPM. It builds on Assignment 2's featured projects, search, theme switch and contact demo by adding a live GitHub repository browser.
+A computer science portfolio for SWE 363 at KFUPM. It extends the Assignment 3 website with an interactive, 16-bit arithmetic logic unit inspired by a team processor project in Logisim. The earlier featured-project search, repository browser, theme preference, local contact demo and visit timer are available on the same page.
+
+**[Open the live portfolio](https://saeed-alorayj-systems-portfolio.bronzepersimmon128.chatgpt.site)**
 
 ## Run locally
 
-From the project directory, run:
+Install Python 3, download or clone this repository, then open a terminal in the folder containing `index.html`.
 
 ```sh
 python -m http.server 8000
 ```
 
-Open http://localhost:8000. No build step, dependencies or API key are required. The GitHub section needs an internet connection.
+On Windows, use `py -m http.server 8000` if your Python launcher is named `py`. Open http://localhost:8000 and stop the server with Ctrl+C. No build, secret keys, or package installation is needed. The live repository list requires internet.
 
-## Try it
+## Visitor guide
 
-- Search for “Campus” under Projects to find the dashboard.
-- Under GitHub repositories, choose a language and sort by name. Refresh to restore both selections.
-- Expand “Time on this page” in the footer to see the elapsed time since navigation.
-- Switch the theme, refresh, and check that it stays selected.
-- Submit an empty contact form to focus the first invalid field. Valid input produces a local confirmation.
+1. Select **Try the 16-bit workbench**. Try ADD with 65535 and 1. The output wraps to zero. Try SUB with 0 and 1 for 65535, shown as 0xFFFF. Enter an invalid shift count to see the input rule.
+2. Under **Projects**, type Campus to narrow the featured examples. Clear the search to restore both.
+3. Under **GitHub repositories**, choose a language, then sort by name or recent update. Refresh the page to restore those preferences. Select a repository name to inspect its source. If GitHub is temporarily unavailable, use **Try again**.
+4. Select **Dark Mode** to change and remember the theme. Under **Contact Me**, try submitting an empty or malformed field, then a valid form. This local demo validates input without transmitting the message.
+5. Expand **Time on this page** in the footer to see elapsed time for this visit.
 
-## Files
+## Project files
 
-The page is in `index.html`, with styles in `css/styles.css`. The original interactions are in `js/script.js`, and GitHub loading and display are in `js/repositories.js`. Project illustrations are stored in `assets/images/`.
+| Path | Contents |
+| --- | --- |
+| index.html, css/, assets/images/ | Page, responsive styling and local illustrations |
+| js/workbench.js | Input validation and fixed-width arithmetic |
+| js/repositories.js | External API, retry, filtering, sorting and preference storage |
+| js/script.js | Theme, search, form validation and timer |
+| [Technical documentation](docs/technical-documentation.md) | Architecture, constraints, performance, compatibility and test scenarios |
+| [AI usage report](docs/ai-usage-report.md) | Assistance, evidence log and declaration for student review |
+| [Slides](presentation/slides.pdf) · [Demo video](presentation/demo-video.mp4) · [Speaking notes](presentation/speaker-notes.md) | English presentation and demonstration |
 
-[Technical documentation](docs/technical-documentation.md) · [AI usage report](docs/ai-usage-report.md)
+ChatGPT (Codex) assisted with programming, testing, documentation, slides, script and video production. The demo uses synthetic English narration. AI evidence is submitted separately on Blackboard.
