@@ -32,7 +32,7 @@ On Windows, use `py -m http.server 8000` if your Python launcher is named `py`. 
 | js/script.js | Theme, search, form validation and timer |
 | [Technical documentation](docs/technical-documentation.md) | Architecture, constraints, performance, compatibility and test scenarios |
 | [AI usage report](docs/ai-usage-report.md) | Assistance, evidence log and declaration for student review |
-| [Slides](presentation/slides.pdf) · [Demo video](presentation/demo-video.mp4) · [Speaking notes](presentation/speaker-notes.md) | English presentation and demonstration |
+| [Slides](presentation/slides.pdf) · [Demo video](presentation/demo-video.mp4) | English presentation and demonstration |
 
 ## Learning outcomes
 
