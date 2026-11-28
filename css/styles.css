@@ -796,3 +796,5 @@ body.dark-theme {
 #alu-output dd { font: bold clamp(1rem, 2vw, 1.3rem) monospace; color: #a3f0c9; margin: 0; }
 @media (max-width: 760px) { #workbench .section-container { grid-template-columns: 1fr; } .nav-links { flex-wrap: wrap; justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+#repo-retry { color: var(--primary-color); background: var(--surface-color); border: 2px solid currentColor; }
+#repo-retry:hover { color: var(--text-color); }
