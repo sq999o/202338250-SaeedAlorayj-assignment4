@@ -40,8 +40,8 @@ The complete and unedited conversations, including the additional AI interaction
 
 ## Declaration for personal confirmation
 
-**Status: pending student confirmation.**
+**Status:Confirmed.**
 
-Saeed ALORAYJ · 202338250 · Date of confirmation: pending
+Saeed ALORAYJ · 202338250 · Date of confirmation: 28/11/2026
 
 > I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
