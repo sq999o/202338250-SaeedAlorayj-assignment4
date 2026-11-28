@@ -771,3 +771,28 @@ body.dark-theme {
 #repo-list a { color: var(--primary-color); font-weight: bold; }
 #repo-list p { margin: .4rem 0 0; }
 #repo-retry[hidden] { display: none; }
+
+/* Systems workbench and visual identity */
+.site-header {
+    background-color: #102a29;
+    background-image: linear-gradient(90deg, transparent 97%, #ffffff0b 97%), linear-gradient(0deg, transparent 97%, #ffffff0b 97%);
+    background-size: 32px 32px;
+}
+.eyebrow { color: #9defc4; }
+.hero .primary-btn { color: #102a29; background: #a3f0c9; }
+.hero .secondary-btn { color: white; border-color: #a3f0c9; }
+.hero .secondary-btn:hover { color: #102a29; background: #a3f0c9; }
+#workbench { background: var(--surface-color); }
+#workbench .section-container { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
+.bench-intro .bench-kicker { color: var(--muted-color); font-weight: 700; }
+.bench-panel { background: #102a29; color: #e3f4ed; padding: clamp(1rem, 3vw, 2.2rem); border-radius: 1rem; }
+#alu-form { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+#alu-form label:first-child { grid-column: 1 / -1; }
+#alu-form label { font-size: .9rem; font-weight: bold; }
+#alu-form :is(input,select) { display: block; width: 100%; margin-top: .4rem; padding: .65rem; border-radius: .4rem; border: 1px solid #6f9584; background: #fcfffd; color: #102a29; font: inherit; }
+#alu-error:not(:empty) { color: #ffccac; margin-top: 1rem; }
+#alu-output dl { display: flex; gap: .6rem 1.8rem; flex-wrap: wrap; padding-top: 1rem; margin-top: 1rem; border-top: 1px solid #56746b; }
+#alu-output dt { font-size: .8rem; }
+#alu-output dd { font: bold clamp(1rem, 2vw, 1.3rem) monospace; color: #a3f0c9; margin: 0; }
+@media (max-width: 760px) { #workbench .section-container { grid-template-columns: 1fr; } .nav-links { flex-wrap: wrap; justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }

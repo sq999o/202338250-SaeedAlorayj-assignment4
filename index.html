@@ -8,6 +8,8 @@
     <title>Saeed Alorayj | Portfolio</title>
 
     <link rel="stylesheet" href="css/styles.css">
+    <meta name="description" content="Saeed Alorayj’s computer science portfolio at KFUPM. Explore web projects and experiment with a 16-bit arithmetic logic unit.">
+    <script src="js/workbench.js" defer></script>
     <script src="js/script.js" defer></script>
     <script src="js/repositories.js" defer></script>
 </head>
@@ -22,6 +24,7 @@
             <div class="nav-links">
                 <a href="#about">About</a>
                 <a href="#projects">Projects</a>
+                <a href="#workbench">Workbench</a>
                 <a href="#contact">Contact</a>
             </div>
 
@@ -37,15 +40,15 @@
                 Computer Science Student at KFUPM
             </p>
 
-            <h1>Hi, I'm Saeed Alorayj.</h1>
+            <h1>Saeed Alorayj.</h1>
 
             <p class="tagline">
-                Learning, building, and improving through technology.
+                I build web interfaces and explore how processors work, one instruction at a time.
             </p>
 
             <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">
-                    View My Projects
+                <a href="#workbench" class="btn primary-btn">
+                    Try the 16-bit workbench
                 </a>
 
                 <a href="#contact" class="btn secondary-btn">
@@ -79,6 +82,30 @@
 
         </section>
 
+
+        <section class="section" id="workbench" aria-labelledby="workbench-title">
+            <div class="section-container">
+                <div class="bench-intro">
+                    <p class="bench-kicker">Computer architecture</p>
+                    <h2 id="workbench-title">16-bit ALU workbench</h2>
+                    <p>My team built a 16-bit processor in Logisim. Try four operations from its arithmetic logic unit here. Add 1 to 65535 and watch the result wrap to zero.</p>
+                </div>
+                <div class="bench-panel">
+                    <form id="alu-form">
+                        <label>Operation<select name="operation">
+                            <option value="add">ADD · Add</option><option value="sub">SUB · Subtract</option>
+                            <option value="xor">XOR · Exclusive OR</option><option value="sll">SLL · Shift left</option>
+                        </select></label>
+                        <label>Operand A (0–65535)<input name="operandA" type="number" min="0" max="65535" step="1" required value="15" aria-describedby="alu-error"></label>
+                        <label><span id="operand-b-label">Operand B (0–65535)</span><input name="operandB" type="number" min="0" max="65535" step="1" required value="1" aria-describedby="alu-error"></label>
+                    </form>
+                    <p id="alu-error" role="status"></p>
+                    <div id="alu-output" aria-live="polite">
+                        <dl><div><dt>Hexadecimal</dt><dd id="alu-hex"></dd></div><div><dt>Unsigned decimal</dt><dd id="alu-dec"></dd></div><div><dt>Binary</dt><dd id="alu-bits"></dd></div></dl>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- Projects -->
         <section id="projects" class="section alternate-section">
@@ -263,7 +290,7 @@
             <p id="visit-time"></p>
         </details>
         <p>
-            &copy; 2026 Saeed Alorayj. Portfolio Assignment 3.
+            &copy; 2026 Saeed Alorayj. Personal portfolio.
         </p>
 
     </footer>
