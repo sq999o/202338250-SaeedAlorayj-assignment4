@@ -14,6 +14,7 @@ ChatGPT (Codex, GPT-6) assisted with the workbench design and code, visual polis
 | A01 | ChatGPT (Codex, GPT-6) | 2026-11-28 | Interactive processor workbench | index.html, css/styles.css, js/workbench.js | Draft used two unsigned operands. Shift-count validation and fixed-width masking were checked at numerical boundaries. During presentation review, retry text was found difficult to read and its contrast was corrected. |
 | A02 | ChatGPT (GPT-6), Flite | 2026-11-28 | Slide layout, demo sequence, voice-over and editing | presentation/ | Recorded real interface states, replayed GitHub data and simulated failure and empty states. Rebuilt the capture after improving the retry control, checked PDF page bounds, duration and full video decode. |
 | A03 | ChatGPT (Codex, GPT-6) | 2026-11-28 | User guide, technical explanations and verification | README.md, docs/ | Cross-checked paths, public URL, control names and expected results against the implementation. Browser observations and environment limits are identified separately. |
+| A04 | ChatGPT (GPT-6.2) | 2026-11-28 | Personal description and documentation revisions | index.html, README.md, docs/ai-usage-report.md | Suggested updated wording for the processor description, learning outcomes and AI usage disclosure. Personal implementation and verification are the student's responsibility. |
 
 ## Benefits and challenges
 
@@ -21,15 +22,25 @@ AI accelerated the test design by proposing boundary cases for unsigned arithmet
 
 ## Learning outcomes for student review
 
-The implementation illustrates how masking maps an arbitrary arithmetic result back to sixteen bits, why shifting requires a different range for operand B, and how localStorage differs from in-memory data. The student should reproduce one boundary calculation, explain how retry works, and record their actual learning and independent modifications before affirming the declaration.
+This assignment helped me understand how HTML, CSS, and JavaScript work together to create an interactive website. I improved my understanding of API integration, input validation, localStorage, and website testing.
+
+I also learned how 16-bit arithmetic can be demonstrated through a web interface. For example, adding 1 to 65535 produces zero because the result is limited to 16 bits. This assignment helped me connect my previous processor project with web development.
 
 ## Responsible use and student modifications
 
-The generated materials are identified above. No independent student modification or review is claimed at preparation time. Before submission, review the code, make and document your own edits, rerun the affected behavior, and add the complete unedited conversation export and any additional AI interactions to the separate evidence ZIP. Keep the intermediate generated artifacts as produced.
+ChatGPT assisted with the code, testing, documentation, presentation, script, and video production. The English narration was generated using Flite.
+
+My personal modification focuses on updating the processor project description in index.html to reflect my experience working with a teammate to design and test a 16-bit processor using Logisim Evolution.
+
+I also revised the README.md and AI usage report to include learning outcomes and a clearer explanation of AI assistance. ChatGPT helped me prepare the wording for these additional modifications.
+
+To verify the modifications, I need to open the website in my browser, check the updated description, and test the ALU workbench to ensure that its functionality remains unchanged.
+
+The complete and unedited conversations, including the additional AI interactions, must be included in the separate evidence ZIP submitted on Blackboard.
 
 ## Declaration for personal confirmation
 
-**Status: pending student confirmation.** Complete this section only after personally reviewing the submission, understanding the code and verifying the completeness of the evidence. Replace this status with the actual confirmation date when true.
+**Status: pending student confirmation.**
 
 Saeed ALORAYJ · 202338250 · Date of confirmation: pending
 
